@@ -1,0 +1,25 @@
+# Only the code, the stat tables and the repo files are published.
+# Everything else is ignored, including the copyrighted game content
+# (images, models, scripts, sounds, text).
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/src/
+!/tables/
+
+# Game files, wherever they turn up
+*.[iI][sS][oO]
+*.[gG][cC][mM]
+*.[rR][vV][zZ]
+*.[cC][iI][sS][oO]
+*.[dD][oO][lL]
+
+# Ghidra projects
+*.gpr
+*.rep/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
